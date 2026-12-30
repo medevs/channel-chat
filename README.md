@@ -7,6 +7,8 @@
 [![React](https://img.shields.io/badge/React-19.2-61dafb)](https://reactjs.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL%2017-3ECF8E)](https://supabase.com/)
 
+Related project: [MentorClone](https://mentorclone.ai/) is my project where you can ask AI mentors questions and check their sources. I use AI agents to build and run it.
+
 ## 🎯 What is ChannelChat?
 
 ChannelChat is an AI-powered platform that lets you have conversations with YouTube creators based on their actual video content. Unlike generic AI chatbots, ChannelChat:
